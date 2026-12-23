@@ -80,6 +80,6 @@ st.pyplot(fig)
 
 # Footer nhỏ ở cuối trang
 st.markdown(
-    "<p style='font-size:12px; color:gray; text-align:center;'>Người tạo: Nguyễn Ngọc Huỳnh Hoa - MSSV:082308012385</p>",
+    "<p style='font-size:12px; color:gray; text-align:center;'>Người tạo: Nguyễn Trần Tuyết Hân  - MSSV:082308012385</p>",
     unsafe_allow_html=True,
 )
